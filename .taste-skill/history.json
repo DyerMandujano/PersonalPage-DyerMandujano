@@ -1,0 +1,20 @@
+{
+  "moments": [
+    {
+      "id": "word-highlight",
+      "at": "2026-11-22T00:23:07.124Z",
+      "seed": "14c195f7"
+    }
+  ],
+  "palettes": [
+    "cobalt-on-sand"
+  ],
+  "types": [
+    "instrument-serif"
+  ],
+  "dealt": [
+    "instrument-serif",
+    "schibsted",
+    "figtree"
+  ]
+}
